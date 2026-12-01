@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://KEVINMULRYNE.github.io/yes50/sitemap.xml
